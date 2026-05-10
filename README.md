@@ -60,7 +60,7 @@ Stock-Market-Data-Analyzer/
 
 ```bash
 pip install -r requirements.txt
-python main.py
+streamlit run app.py
 ```
 
 ---

@@ -1,101 +1,297 @@
-# Stock Market Data Analyzer
+# 🏦 Bloomberg Luxury Stock Terminal
 
-## Overview
+A modern, interactive, and professional **Stock Market Analysis Dashboard** built with Python and Streamlit.
 
-This project analyzes stock market data using Python.
+The Bloomberg Luxury Stock Terminal provides a centralized interface for analyzing stock market data through interactive charts, technical indicators, fundamental analysis, portfolio tracking, stock comparison, and market news.
 
-It fetches stock prices from Yahoo Finance and performs:
-- Trend analysis
-- Moving average analysis
+---
+
+## 📌 Project Overview
+
+The **Bloomberg Luxury Stock Terminal** is designed as a professional financial analytics dashboard inspired by modern stock market terminals.
+
+The application allows users to enter a stock ticker and explore historical market data through multiple analytical modules.
+
+It combines:
+
+- 📊 Market Data Analysis
+- 📈 Technical Indicators
+- 💰 Fundamental Analysis
+- 🔄 Stock Comparison
+- 💼 Portfolio Tracking
+- 📰 Market News
+- 📉 Interactive Financial Charts
+
+The application provides an intuitive and visually rich interface for exploring stock market information.
+
+---
+
+# ✨ Key Features
+
+## 🏠 Market Overview
+
+The Market Overview dashboard provides a complete snapshot of a selected stock.
+
+### Features
+
+- Stock ticker search
+- Historical price data
+- Interactive candlestick chart
+- EMA 20
+- EMA 50
+- Trading volume
+- RSI indicator
+- Highest price
+- Lowest price
+- Current price
 - Volatility analysis
-- Return calculations
-- Data visualization
+- Buy / Sell / Hold signal
 
 ---
 
-## Problem Statement
+## 📊 Technical Analysis
 
-Investors and analysts need automated tools to analyze stock trends and risk.
+The Technical Analysis module provides detailed analysis of price trends using technical indicators.
 
-This project helps users understand:
-- Stock performance
-- Market trends
-- Risk levels
-- Historical price movement
+### Indicators
+
+- EMA 20
+- EMA 50
+- EMA 200
+- RSI
+- Closing price trend
+- Overbought detection
+- Oversold detection
+- Neutral RSI detection
+
+### RSI Interpretation
+
+| RSI Value | Market Condition |
+|-----------|------------------|
+| Above 70 | 🔴 Overbought |
+| 30 – 70 | 🟡 Neutral |
+| Below 30 | 🟢 Oversold |
 
 ---
 
-## Features
+## 💰 Fundamental Analysis
 
-- Real-time stock data fetching
-- CSV support
-- Daily returns analysis
-- Moving averages
-- Volatility analysis
-- Data visualization
-- Report generation
+The Fundamental Analysis module helps users understand the financial health and valuation of a company.
+
+It provides important company-level information and financial metrics for investment research.
 
 ---
 
-## Tech Stack
+## 🔄 Stock Comparison
+
+The Stock Comparison module allows users to compare multiple stocks and analyze their market performance.
+
+Users can compare stocks based on their historical market data and visualize differences through interactive charts.
+
+---
+
+## 💼 Portfolio
+
+The Portfolio module provides a centralized view for monitoring selected stocks.
+
+It helps users organize and analyze their stock holdings within the dashboard.
+
+---
+
+## 📰 Market News
+
+The Market News module provides relevant financial news related to selected stocks.
+
+This helps users combine quantitative market analysis with current market information.
+
+---
+
+# 📈 Interactive Charts
+
+The application uses **Plotly** to provide interactive financial visualizations.
+
+### Supported visualizations
+
+- Candlestick charts
+- EMA trend lines
+- RSI charts
+- Volume charts
+- Historical price charts
+- Comparison charts
+
+Users can zoom, pan, hover over data points, and interact with charts dynamically.
+
+---
+
+# 🧠 Technologies Used
+
+### Programming Language
 
 - Python
+
+### Framework
+
+- Streamlit
+
+### Data Analysis
+
 - Pandas
 - NumPy
-- Matplotlib
-- Seaborn
-- yfinance
+
+### Financial Data
+
+- yFinance
+
+### Visualization
+
+- Plotly
+
+### Development Tools
+
+- Visual Studio Code
+- Git
+- GitHub
 
 ---
 
-## Folder Structure
+# 📁 Project Structure
 
 ```text
-Stock-Market-Data-Analyzer/
-```
+Bloomberg-Luxury-Stock-Terminal/
+│
+├── app.py
+├── requirements.txt
+├── README.md
+│
+├── pages/
+│   ├── 1_Overview.py
+│   ├── 2_Technical.py
+│   ├── 3_Fundamentals.py
+│   ├── 4_Compare.py
+│   ├── 5_Portfolio.py
+│   └── 6_News.py
+│
+└── src/
+    ├── __init__.py
+    ├── analysis.py
+    ├── data_fetcher.py
+    ├── forecast.py
+    ├── fundamentals.py
+    ├── news.py
+    └── signals.py
 
----
 
-## How To Run
+⚙️ Installation
+1. Clone the Repository
+git clone https://github.com/nidhibahurupi03-hue/Bloomberg-Luxury-Stock-Terminal.git
 
-```bash
+2. Navigate to the Project
+cd Bloomberg-Luxury-Stock-Terminal
+
+3. Create a Virtual Environment
+python -m venv venv
+
+Windows
+venv\Scripts\activate
+
+macOS / Linux
+source venv/bin/activate
+
+
+📦 Install Dependencies
+
+Install all required Python packages using:
 pip install -r requirements.txt
+▶️ Run the Application
+
+Start the Streamlit application using:
 streamlit run app.py
-```
+The application will open automatically in your browser.
 
----
+🖥️ Application Workflow
 
-## Sample Output
+User
+  │
+  ▼
+Enter Stock Ticker
+  │
+  ▼
+Fetch Market Data
+  │
+  ▼
+Data Processing
+  │
+  ├── Price Analysis
+  ├── Technical Indicators
+  ├── Fundamental Analysis
+  ├── Stock Comparison
+  ├── Portfolio Analysis
+  └── Market News
+  │
+  ▼
+Interactive Dashboard
 
-- Stock price chart
-- Moving average chart
-- Daily return analysis
-- TXT report
+📊 Technical Analysis Workflow
 
----
+Stock Market Data
+        │
+        ▼
+Data Cleaning
+        │
+        ▼
+Price & Volume Data
+        │
+        ├── EMA 20
+        ├── EMA 50
+        ├── EMA 200
+        └── RSI
+        │
+        ▼
+Trend Analysis
+        │
+        ▼
+Trading Signal
 
-## Industry Relevance
+🔐 Data Source
 
-Useful for:
-- Python Developer roles
-- Data Analyst roles
-- Financial Analyst roles
-- FinTech projects
+Market data is retrieved using the Yahoo Finance data interface through yFinance.
+The application uses historical market information to generate analytical charts and indicators.
+Note: This project is intended for educational and analytical purposes and should not be considered financial advice.
 
----
+🚀 Future Enhancements
 
-## Learning Outcomes
+Planned improvements may include:
+🤖 Machine Learning based stock prediction
+📈 Advanced forecasting models
+🔔 Price alerts
+📊 More technical indicators
+🧠 AI-powered market insights
+📱 Responsive mobile interface
+☁️ Cloud deployment
+🔐 User authentication
+💾 Persistent portfolio storage
+📉 Advanced risk analysis
 
-- Financial data analysis
-- Python automation
-- Data visualization
-- API integration
-- GitHub project management
 
----
+📸 Screenshots
+🏠 Home Dashboard
+📊 Market Overview
+📈 Technical Analysis
+💰 Fundamental Analysis
+🔄 Stock Comparison
+💼 Portfolio
+📰 Market News
 
-## Disclaimer
 
-This project is for educational purposes only.
+👩‍💻 Author
+Nidhi Bahurupi
+Computer Engineering Student
 
-It does NOT provide financial advice or investment recommendations.
+GitHub
+https://github.com/nidhibahurupi03-hue
+
+⭐ Project
+If you find this project useful or interesting, consider giving the repository a ⭐ on GitHub.
+
+📄 License
+This project is developed for educational and demonstration purposes.
